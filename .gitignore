@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+out/
+target/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+.env
+*.tmp
